@@ -11,8 +11,8 @@ Here are some useful books that I recommend reading
 
 Here are some useful twitterers I recommend following
 
-https://twitter.com/JoshuaKerievsky
-https://twitter.com/jeffsutherland
-https://twitter.com/WardCunningham
-https://twitter.com/martinfowler
-https://twitter.com/KentBeck
+1. https://twitter.com/JoshuaKerievsky
+2. https://twitter.com/jeffsutherland
+3. https://twitter.com/WardCunningham
+4. https://twitter.com/martinfowler
+5. https://twitter.com/KentBeck
