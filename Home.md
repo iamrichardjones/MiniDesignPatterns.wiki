@@ -3,6 +3,7 @@ Welcome to the MiniDesignPatterns wiki!
 Here are some useful links I use on the internet most days
 
 1. [Stackoverflow](www.stackoverflow.com)
+2. [Engadget](http://www.engadget.com/uk/)
 
 
 Here are some useful books that I recommend reading
